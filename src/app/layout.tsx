@@ -48,7 +48,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 プライバシーポリシー
               </Link>
               <span>|</span>
-              <a href="mailto:your@email.com" className="hover:text-[#F59E0B] transition-colors">
+              <a href="mailto:zy089398@gmail.com" className="hover:text-[#F59E0B] transition-colors">
                 お問い合わせ
               </a>
             </div>

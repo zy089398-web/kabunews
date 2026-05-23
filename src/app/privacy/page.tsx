@@ -116,8 +116,8 @@ export default function PrivacyPage() {
               プライバシーポリシーに関するお問い合わせは、以下のメールアドレスまでご連絡ください。
             </p>
             <p className="mt-2">
-              <a href="mailto:your@email.com" className="text-[#F59E0B] hover:underline">
-                your@email.com
+              <a href="mailto:zy089398@gmail.com" className="text-[#F59E0B] hover:underline">
+                zy089398@gmail.com
               </a>
             </p>
           </Section>
