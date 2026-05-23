@@ -13,11 +13,21 @@ const notoSansJP = Noto_Sans_JP({
 export const metadata: Metadata = {
   title: '株AI分析',
   description: '最新の株式ニュースをAIが即座に分析。投資判断をサポートします。',
+  other: {
+    'google-adsense-account': 'ca-pub-8981011615816231',
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="ja" className={`${notoSansJP.variable} h-full`}>
+      <head>
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8981011615816231"
+          crossOrigin="anonymous"
+        />
+      </head>
       <body className="min-h-full flex flex-col bg-[#0F172A] font-sans antialiased">
 
         {/* 免責事項バナー */}
